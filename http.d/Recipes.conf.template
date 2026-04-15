@@ -6,9 +6,9 @@ uwsgi_temp_path /tmp/uwsgi_temp;
 scgi_temp_path /tmp/scgi_temp;
 
 server {
-  listen ${TANDOOR_PORT};
+  listen ${TANDOOR_PORT} default_server;
   listen [::]:${TANDOOR_PORT} ipv6only=on;
-  server_name localhost;
+  server_name _;
 
   client_max_body_size 512M;
 
